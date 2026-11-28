@@ -1,0 +1,10 @@
+{
+  "episodes_trained": 389,
+  "steps": 84320,
+  "solved_at_episode": 389,
+  "final_mean100": 475.21,
+  "greedy_eval_mean": 500.0,
+  "greedy_eval_std": 0.0,
+  "use_target": true,
+  "double": true
+}
